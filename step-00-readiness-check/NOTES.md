@@ -15,7 +15,7 @@ Checked on 2026-12-04 (macOS, Apple silicon).
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending: forked and cloned in GitHub Desktop; commit, tag `step-00-done` and push still to do | — |
+| 1. Git and GitHub | Yes (forked, cloned, committed, tagged `step-00-done` and pushed in GitHub Desktop; the tag needed a second try) | Nothing needed |
 | 2. The terminal | Yes | Nothing needed |
 | 3. Reading TypeScript | Yes, on the second try (first try mixed up questions 1 and 3) | 13.1, 14.2, 14.4, 14.5, 14.7 |
 | 4. HTTP, JSON and APIs | Yes (`curl` hit GitHub's 60/hour rate limit with a 403; an authenticated `gh api` call got the 200) | Nothing needed |
