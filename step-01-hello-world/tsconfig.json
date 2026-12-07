@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es2024",
+    "lib": ["es2024"],
+    "module": "es2022",
+    // Wrangler (esbuild) bundles the code, so TypeScript only checks types.
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    // Each file must make sense on its own, because esbuild compiles them one at a time.
+    "isolatedModules": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    // Runtime types come from `wrangler types` (the generated file), plus Node's.
+    "types": ["./worker-configuration.d.ts", "node"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "vitest.config.ts"]
+}
